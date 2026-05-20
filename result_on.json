@@ -1,0 +1,14 @@
+{
+  "enable_prefix_caching": true,
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "n_prompts": 100,
+  "max_tokens": 64,
+  "elapsed_sec": 1.939943334000418,
+  "throughput_req_per_sec": 51.547897429450614,
+  "throughput_tok_per_sec": 45262.6622958777,
+  "input_tokens_total": 81407,
+  "output_tokens_total": 6400,
+  "input_tokens_per_prompt": 814,
+  "ttft_sec": null,
+  "e2e_sec": null
+}
